@@ -1,0 +1,5 @@
+Juan Perez,Matematica,85
+Ana Lopez,Fisica,92
+Carlos Ruiz,Programacion,78
+Maria Flores,Matematica,90
+Luis Mamani,Fisica,73
